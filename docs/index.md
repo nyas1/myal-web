@@ -1,7 +1,7 @@
 ---
 title: MYAL
 layout: home
-syncLastEpoch: 1796921202
+syncLastEpoch: 1797012190
 hero:
   name: Material You App List
   tagline: Curated apps that follow Material Design 3 ✨
